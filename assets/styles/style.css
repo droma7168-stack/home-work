@@ -1,0 +1,73 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+
+ text-align: center;   
+background-image: url(/assets/images/plyazh.jpeg);
+background-repeat: no-repeat;
+background-size:cover;
+background-position: center;
+height: 100vh;
+color: #926239; 
+}
+
+.button{
+background-color: #926239;
+color: white;
+border-radius: 10px;
+height: 40px;
+width: 110px;
+font-size:17px;
+padding: 10px;
+}
+.one{
+ background-color: #926239;  
+ text-align: center; 
+ color: whitesmoke;
+ font-size: 20px;
+ padding: 10px;
+}
+
+.title{
+padding-top: 280px;
+}
+
+.two{
+     background-color: whitesmoke ;
+     text-align: center;
+     color: #926239;
+     font-size: 20px;
+     padding: 10px;
+
+}
+
+.box{
+ display: inline-block;   
+background-color: #926239;
+text-align: center;
+color: whitesmoke;
+font-size: 20px;
+padding: 5px;
+width: 32vw;
+}
+
+.box1{
+ display: inline-block;   
+background-color: whitesmoke;
+text-align: center;
+color: #926239;
+font-size: 20px;
+padding: 5px;
+width: 33vw;
+}
+.p{
+ font-family: Arial, Helvetica, sans-serif;   
+}
+ 
+.subtitle{
+ padding: 12px ;   
+
+}
